@@ -73,3 +73,12 @@ export const logout = (req, res) => {
 
   res.json({ message: "Logged out successfully" });
 };
+
+
+
+export const getMe = (req, res) => {
+  res.status(200).json({
+    message: "Authenticated",
+    user: req.user, 
+  });
+};

@@ -66,3 +66,16 @@ export const getBidsForGig = async (req, res) => {
     res.status(500).json({ message: error.message });
   }
 };
+
+
+export const getMyBids = async (req, res) => {
+  try {
+    const bids = await Bid.find({ freelancerId: req.user.id })
+      .populate("gigId", "title budget status")
+      .sort({ createdAt: -1 });
+
+    res.status(200).json(bids);
+  } catch (error) {
+    res.status(500).json({ message: error.message });
+  }
+};
