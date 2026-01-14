@@ -70,36 +70,54 @@ View applied bids
 Frontend
 
 React (Vite)
+
 Tailwind CSS
+
 React Router
+
 Axios
+
 React Icons
 
 Backend
 
 Node.js
+
 Express.js
+
 MongoDB + Mongoose
+
 JWT Authentication
+
 Cookie-based auth
+
 
 # ENV
 PORT=5000
 
 MONGO_URI=your_mongodb_connection_string
+
 JWT_SECRET=your_secret_key
+
 NODE_ENV=development
 
 # Backend
 cd backend
+
 npm install
+
 npm run dev
+
 
 # Frontend
 cd frontend
+
 npm install
+
 npm run dev
 
-Developer: Zaid Yargatti
+
+Developer:Zaid Yargatti
 Tech Stack: MERN
+
 
